@@ -1,10 +1,10 @@
 {
-  "versionCode": 10601,
-  "versionName": "1.6.1",
-  "version": "1.6.1",
-  "apkUrl": "https://github.com/livvaa/seyirva-releases/releases/download/v1.6.1/app-release.apk",
-  "sizeBytes": 1859818,
-  "notes": "- Yeni uygulama ikonu, TV banner'ı ve açılış ekranı; arayüzün yeni görsel diliyle uyumlu.",
-  "releaseNotes": "- Yeni uygulama ikonu, TV banner'ı ve açılış ekranı; arayüzün yeni görsel diliyle uyumlu.",
+  "versionCode": 10602,
+  "versionName": "1.6.2",
+  "version": "1.6.2",
+  "apkUrl": "https://github.com/livvaa/seyirva-releases/releases/download/v1.6.2/app-release.apk",
+  "sizeBytes": 1891731,
+  "notes": "- Yeni sinema arayüzü: daha sade menüler, ayarlar ve kanal listesi.\n- Kendi Kanallarım: m3u listesi, tek kanal ve Xtream ekleme. TV'de QR kodla, telefon ve tablette doğrudan uygulamadan.\n- Listede olan bir kanalı kendi adresinizle eklerseniz ayrı kanal oluşmaz; adresiniz o kanalın kaynağı olur.\n- Çözünürlük, ses ve altyazı değişimleri sağ üstte bildirimle gösteriliyor.\n- Kaynak ve hak bildirimi açılışta ekranın üstünde gösteriliyor.\n- Telefonda bilgi bandı ve oynatma düzeni düzeltildi; çevresel ışık varsayılan açık.\n- Buzlu Cam ayarı kaldırıldı.\n- Kanal ve ülke listesinde gezinme akıcı hale getirildi; çeşitli kararlılık düzeltmeleri.",
+  "releaseNotes": "- Yeni sinema arayüzü: daha sade menüler, ayarlar ve kanal listesi.\n- Kendi Kanallarım: m3u listesi, tek kanal ve Xtream ekleme. TV'de QR kodla, telefon ve tablette doğrudan uygulamadan.\n- Listede olan bir kanalı kendi adresinizle eklerseniz ayrı kanal oluşmaz; adresiniz o kanalın kaynağı olur.\n- Çözünürlük, ses ve altyazı değişimleri sağ üstte bildirimle gösteriliyor.\n- Kaynak ve hak bildirimi açılışta ekranın üstünde gösteriliyor.\n- Telefonda bilgi bandı ve oynatma düzeni düzeltildi; çevresel ışık varsayılan açık.\n- Buzlu Cam ayarı kaldırıldı.\n- Kanal ve ülke listesinde gezinme akıcı hale getirildi; çeşitli kararlılık düzeltmeleri.",
   "mandatory": true
 }
