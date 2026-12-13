@@ -1,10 +1,10 @@
 {
-  "versionCode": 10603,
-  "versionName": "1.6.3",
-  "version": "1.6.3",
-  "apkUrl": "https://github.com/livvaa/seyirva-releases/releases/download/v1.6.3/app-release.apk",
-  "sizeBytes": 1894947,
-  "notes": "- Kanala özel HTTP Referer ve User-Agent desteği eklendi (iptv-org #EXTVLCOPT:http-referrer / http-user-agent ve kullanıcı M3U listeleri).\n- Referer/User-Agent gerektiren kanallar Android uygulamasında artık doğrudan ana kaynak olarak oynatılıyor.",
-  "releaseNotes": "- Kanala özel HTTP Referer ve User-Agent desteği eklendi (iptv-org #EXTVLCOPT:http-referrer / http-user-agent ve kullanıcı M3U listeleri).\n- Referer/User-Agent gerektiren kanallar Android uygulamasında artık doğrudan ana kaynak olarak oynatılıyor.",
+  "versionCode": 10604,
+  "versionName": "1.6.4",
+  "version": "1.6.4",
+  "apkUrl": "https://github.com/livvaa/seyirva-releases/releases/download/v1.6.4/app-release.apk",
+  "sizeBytes": 1895003,
+  "notes": "- Güncelleme hazır ekranında kumandadaki OK tuşunun doğrudan “Şimdi Kur” butonunu çalıştırmaması düzeltildi.\n- Kanala özel HTTP Referer ve User-Agent desteği (1.6.3) dahil.",
+  "releaseNotes": "- Güncelleme hazır ekranında kumandadaki OK tuşunun doğrudan “Şimdi Kur” butonunu çalıştırmaması düzeltildi.\n- Kanala özel HTTP Referer ve User-Agent desteği (1.6.3) dahil.",
   "mandatory": true
 }
