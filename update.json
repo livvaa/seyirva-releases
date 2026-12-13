@@ -1,10 +1,10 @@
 {
-  "versionCode": 10604,
-  "versionName": "1.6.4",
-  "version": "1.6.4",
-  "apkUrl": "https://github.com/livvaa/seyirva-releases/releases/download/v1.6.4/app-release.apk",
-  "sizeBytes": 1895003,
-  "notes": "- Güncelleme hazır ekranında kumandadaki OK tuşunun doğrudan “Şimdi Kur” butonunu çalıştırmaması düzeltildi.\n- Kanala özel HTTP Referer ve User-Agent desteği (1.6.3) dahil.",
-  "releaseNotes": "- Güncelleme hazır ekranında kumandadaki OK tuşunun doğrudan “Şimdi Kur” butonunu çalıştırmaması düzeltildi.\n- Kanala özel HTTP Referer ve User-Agent desteği (1.6.3) dahil.",
+  "versionCode": 10605,
+  "versionName": "1.6.5",
+  "version": "1.6.5",
+  "apkUrl": "https://github.com/livvaa/seyirva-releases/releases/download/v1.6.5/app-release.apk",
+  "sizeBytes": 1895015,
+  "notes": "- Kanal ve ülke aramasında sanal klavye açıkken seçicinin listeye sıçraması düzeltildi.\n- Klavye açıkken kumandadaki Geri tuşu artık doğrudan klavyeyi kapatıyor.",
+  "releaseNotes": "- Kanal ve ülke aramasında sanal klavye açıkken seçicinin listeye sıçraması düzeltildi.\n- Klavye açıkken kumandadaki Geri tuşu artık doğrudan klavyeyi kapatıyor.",
   "mandatory": true
 }
